@@ -1,0 +1,9 @@
+{
+  "white_cast": ["white cast", "ghostly", "chalky", "grey tint"],
+  "texture": ["greasy", "sticky", "lightweight", "oily", "non-greasy", "absorbs"],
+  "sweat_resistance": ["sweat", "humid", "melts", "reapply"],
+  "eye_sting": ["sting", "burns my eyes", "eyes water"],
+  "breakouts": ["breakout", "pimple", "acne", "clogged"],
+  "price": ["price", "expensive", "worth", "value", "affordable"],
+  "packaging": ["pump", "tube", "leak", "packaging", "cap"]
+}
